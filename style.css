@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  text-align: center;
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 400px;
+}
+
+/* Timer display */
+#display {
+  font-size: 40px;
+  font-weight: bold;
+  font-family: monospace;
+  background-color: #000;
+  color: #0f0;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+/* Buttons layout */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  color: white;
+}
+
+#startBtn { background-color: #28a745; }
+#stopBtn  { background-color: #dc3545; }
+#resetBtn { background-color: #007bff; }
+#lapBtn   { background-color: #6f42c1; }
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Lap display */
+#laps {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  max-height: 150px;
+  overflow-y: auto;
+  border-top: 1px solid #ccc;
+}
+
+#laps li {
+  padding: 8px;
+  text-align: left;
+  font-family: monospace;
+  border-bottom: 1px solid #eee;
+}
+
+/* Theme toggle */
+.theme-toggle {
+  margin-top: 20px;
+}
+
+.theme-toggle input {
+  margin-right: 10px;
+}
+
+/* Dark Theme */
+body.dark {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+body.dark .container {
+  background-color: #1e1e1e;
+}
+
+body.dark #display {
+  background-color: #111;
+  color: #0f0;
+}
+
+body.dark button {
+  color: white;
+}
+
+body.dark #laps li {
+  border-color: #333;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  #display {
+    font-size: 30px;
+    padding: 15px;
+  }
+
+  button {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
+
